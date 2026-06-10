@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Calça Slim Urbana",
+    "category": "calca",
+    "price": 149.90,
+    "image": "/images/calca-slim.svg"
+  },
+  {
+    "id": 2,
+    "name": "Calça Wide Leg Premium",
+    "category": "calca",
+    "price": 189.90,
+    "image": "/images/calca-wide.svg"
+  },
+  {
+    "id": 3,
+    "name": "Camisa Oxford Branca",
+    "category": "camisa",
+    "price": 119.90,
+    "image": "/images/camisa-oxford.svg"
+  },
+  {
+    "id": 4,
+    "name": "Camisa Listrada Retrô",
+    "category": "camisa",
+    "price": 109.90,
+    "image": "/images/camisa-listrada.svg"
+  },
+  {
+    "id": 5,
+    "name": "Blusa Cropped Minimalista",
+    "category": "blusa",
+    "price": 89.90,
+    "image": "/images/blusa-cropped.svg"
+  },
+  {
+    "id": 6,
+    "name": "Blusa Oversized Vintage",
+    "category": "blusa",
+    "price": 99.90,
+    "image": "/images/blusa-oversized.svg"
+  },
+  {
+    "id": 7,
+    "name": "Blusa Ombro a Ombro",
+    "category": "blusa",
+    "price": 79.90,
+    "image": "/images/blusa-ombro.svg"
+  },
+  {
+    "id": 8,
+    "name": "Camisa Linho Verão",
+    "category": "camisa",
+    "price": 134.90,
+    "image": "/images/camisa-linho.svg"
+  }
+]
